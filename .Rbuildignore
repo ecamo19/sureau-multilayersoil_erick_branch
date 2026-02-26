@@ -1,0 +1,12 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^LICENSE\.md$
+^misc\/.*$
+^sureau_example*$
+^\./pixi\.toml$
+^\./pixi\.lock$
+^\./\.pixi$
+^\.pixi$
+^pixi\.lock$
+^pixi\.toml$
+

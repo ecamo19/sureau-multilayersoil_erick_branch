@@ -1,0 +1,3 @@
+# collect functions describing processes inside plant compartment
+# e. g. symplastic or apoplastic fluxes, ...
+# 

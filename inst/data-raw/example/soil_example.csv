@@ -1,0 +1,26 @@
+# parameter;value_1;value_2;...;value_n # comment
+
+### General Parameters
+depth;0.2;0.8;2 # depth of respective layer (m)
+RFC;75 # rock fraction content in respective layer (%)
+gSoil0;30 # soil conductance to vapour (mmol/m2/s)
+offSetPsoil;0 # offset in soil water potential (MPa)
+PsoilAtFieldCapacity;0.033 # (kPa)
+resetSWC;FALSE
+waterSoilTransfer;TRUE
+soilEvap;TRUE
+
+### pedotransfer formulation parameters
+PTF;VG # pedotransfer formulation
+Ksat;1.69 # hydraulic conductivity at saturation (mol/m/s/MPa). Attention: parameter values differ depending on the pedotransfer formulation when modelling the same soil hydraulic properties
+saturation_capacity;0.5 # saturated soil capacity (L3 L-3). Attention: parameter values differ depending on the pedotransfer formulation when modelling the same soil hydraulic properties
+
+# Mualem-van-Genuchten
+residual_capacity;0.098 # residual soil capacity (L3 L-3). This parameter is not needed for the Campbell pedotransfer formulation.
+alpha_vg;0.0005 # van Genuchten parameter (cm-1)
+n_vg;1.55 # van Genuchten parameter
+I_vg;0.5 # van Genuchten parameter
+
+# Campbell PTF parameters
+b_camp;4 # Campbell shape parameter
+psie_camp;-0.025 # air entry potential (Mpa)

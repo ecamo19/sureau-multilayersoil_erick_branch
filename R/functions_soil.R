@@ -1,0 +1,3 @@
+# collect functions describing processes inside soil compartment
+# e. g. infiltration, ...
+# 

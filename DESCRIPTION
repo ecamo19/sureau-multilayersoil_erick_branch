@@ -1,0 +1,21 @@
+Package: sureau
+Type: Package
+Title: The SurEau model: a soil plant hydraulic model dedicated to the estimation of the risk of hydraulic failure
+Version: 0.2.0
+Author: c(person("Nicolas", "Martin-StPaul", role = c("aut", "cre"), email = "nicolas.martin@inrae.fr"),
+            person("François", "Pimont"),role = c("aut", "cre"), email = "francois.pimont@inrae.fr"),
+            person("Gregor", "Rickert"),role = c("aut", "cre"), email = "gregor.rickert@tu-braunschweig.de"),
+            person("Julien", "Ruffault"),role = c("aut", "cre"), email = "julien.ruffault@inrae.fr"))
+Maintainer: The package maintainer <nicolas.martin@inrae.fr>
+Description: More about what it does (maybe more than one line)
+    Use four spaces when indenting paragraphs within the Description.
+URL: https://forgemia.inra.fr/urfm/sureau
+BugReports: https://forgemia.inra.fr/urfm/sureau/-/issues
+Encoding: UTF-8
+LazyData: true
+License: MIT + file LICENSE
+Suggests: 
+    tinytest
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+ByteCompile: true
